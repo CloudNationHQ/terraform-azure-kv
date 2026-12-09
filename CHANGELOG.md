@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.4.0](https://github.com/CloudNationHQ/terraform-azure-kv/compare/v6.3.0...v6.4.0) (2026-12-09)
+
+
+### Features
+
+* add ip_version_type to private endpoints ([#164](https://github.com/CloudNationHQ/terraform-azure-kv/issues/164)) ([1cf7a2b](https://github.com/CloudNationHQ/terraform-azure-kv/commit/1cf7a2b6c6125bd10d45399f611a113967ad41fc))
+
 ## [6.3.0](https://github.com/CloudNationHQ/terraform-azure-kv/compare/v6.2.1...v6.3.0) (2026-11-11)
 
 
